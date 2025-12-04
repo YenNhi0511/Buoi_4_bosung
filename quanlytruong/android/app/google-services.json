@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "707027163140",
+    "project_id": "quanlytruong-9893e",
+    "storage_bucket": "quanlytruong-9893e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:707027163140:android:27baa9e924b04dcd453d51",
+        "android_client_info": {
+          "package_name": "com.example.quanlytruong"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyArLyHGFEq5erULwetM4idtXzXTgRzxfnE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
